@@ -1,4 +1,5 @@
 The scoring system is driven by an Arduino Nano as a dedicated controller. This microcontroller has an ATmega328p and is compatible with the AVR toolchain.
+
 ![image](https://github.com/murphyn6/ECE484PinballMachine/assets/158515070/c6d7757c-2b68-4d62-8639-4f57f1902aa4)
  
 
