@@ -3,6 +3,6 @@ Then, after a moment has passed, the first servo motor will reopen the gate and 
 
 Infrared Sensor: https://store-usa.arduino.cc/products/grove-infrared-reflective-sensor-v1-2?queryID=388800a63f415fb4a3f0fbf587591122&_gl=1*pbg3iz*_ga*MjY2NTIzNTE3LjE3MDY1NzI0ODA.*_ga_NEXN8H46L5*MTcxNTk3ODYxNC40NS4xLjE3MTU5Nzg2MjMuMC4wLjIwMTYxMTgyODI.*_fplc*b3VLSFBXSzVCbHR3N0lrMEFwcnpCUXhMS2hLaXNzd285RlNUc3BZYVNRSU1QdVFrMkdmM0pYU3k1ZHpnQVN4WnNqWkR4VDdNZ0RWNWs1UWYlMkJTeHlyV093N09PNVp3JTJCJTJCWFltdE03ZktyZzZrUWl3Z1k2ZWlQWVZpYUV3NHNnJTNEJTNE&selectedStore=us
 
-Multiball Repository: 
+Multiball Repository: https://github.com/murphyn6/ECE484PinballDesignPiece-Multiball
 
 Video: https://youtube.com/shorts/9rTM_odTakg?feature=share
