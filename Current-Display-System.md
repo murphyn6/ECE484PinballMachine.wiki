@@ -2,6 +2,12 @@ The display capabilities for this machine come from a single Adafruit 2050 TFTLC
 The screen can be found here: https://www.adafruit.com/product/2050
 
 ***
+
+The screen can run in either 8-bit parallel or SPI mode, SPI mode is better for this project, as it requires half the amount of pins. To set this board up for SPI mode, you need to solder the IM2 jumper on the back of the board closed. OR you can tie the IM2 header pin to the 3Vo pin on the screen, **DO NOT TIE THE IM2 PIN TO 5 VOLTS**. The picture below shows the jumper that needs soldered closed. 
+![IMG_2726](https://github.com/murphyn6/ECE484PinballMachine/assets/158515070/313b7892-13ed-4530-931c-f89251337d6e)
+If you are using the board in 8-bit parallel mode, you do not need to solder this jumper closed. 
+
+***
 Driving the display is an Arduino Uno, the board communicates to the screen using SPI communication. 
 Pin assignments to for the screen are:
 * Vin to Arduino 5v
@@ -13,3 +19,8 @@ Pin assignments to for the screen are:
 * C/D to Arduino 9
 * RST to Arduino 8
 CS, CD and RST are "flexible" meaning they can be assigned to any digital pin not in use. These need to be changed in the software as well. 
+The picture below shows the correct headers to use for SPI communication. 
+![IMG_2727](https://github.com/murphyn6/ECE484PinballMachine/assets/158515070/a8e3b05f-c36e-4a68-9f7c-91f52ddb8659)
+
+
+***
