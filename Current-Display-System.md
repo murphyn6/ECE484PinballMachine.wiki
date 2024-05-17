@@ -38,3 +38,11 @@ The picture below shows the correct headers to use for SPI communication.
 * This diagram shows the wiring between the two
 * **DO NOT FORGET THE COMMON GROUND BETWEEN THE TWO BOARDS**
 ![image](https://github.com/murphyn6/ECE484PinballMachine/assets/158515070/7e2faf0b-b2db-40bc-8299-52e3c04fb10f)
+***
+**Software Considerations** 
+*Delays were a hang up for a while, the delays are crucial for a couple reasons. Mainly, the playfield Arduino has a habit of sending a state for longer than necessary. Delays on this end keep the display from becoming bogged down by constant transmission. You can tweak them to experiment, but the delays in the software are what we found to work best.
+***
+**Working Product** 
+
+https://github.com/murphyn6/ECE484PinballMachine/assets/158515070/dcc736a3-7a0b-40c6-be84-9d595095b5ee
+
