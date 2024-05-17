@@ -1,4 +1,4 @@
-The display capabilities for this machine come from a single Adafruit 2050 TFTLCD display, the screen has touch capabilities for future iterations. The screen is driven by an HX8375D mobile display driver. Newer models of the display utilize an IL9341 chip. 
+1. The display capabilities for this machine come from a single Adafruit 2050 TFTLCD display, the screen has touch capabilities for future iterations. The screen is driven by an HX8375D mobile display driver. Newer models of the display utilize an IL9341 chip. 
 The screen can be found here: https://www.adafruit.com/product/2050
 
 ***
@@ -24,9 +24,16 @@ The picture below shows the correct headers to use for SPI communication.
 
 ***
 **Libraries needed for screen functionality**
+* Both of these libraries are available through the Arduino library manager within the IDE, or on github if using an external IDE
 * Adafruit_HX8375D (SPI communication to screen)
 * Adafruit_GFX (Basic graphics functionalities)
 ***
 **Mounting**
-We cut a rectangle that was the size of the screen using a hobby knife, then press fit the screen into the machine. This gave a snug fit that held up during our play tests. 
+* We cut a rectangle that was the size of the screen using a hobby knife, then press fit the screen into the machine. This gave a snug fit that held up during our play tests. 
+![IMG_2699](https://github.com/murphyn6/ECE484PinballMachine/assets/158515070/23321b52-8146-4f44-b8fb-2d0bff2de9a2)
 *** 
+**Communication with playfield**
+* The board that ran the display received data from the board that controlled the playfield. In order to make this work with the least amount of interference, we decided to send a series of pins high or low. The board that controlled the display would read these pins to determine the state of the playfield. 
+* This diagram shows the wiring between the two
+* **DO NOT FORGET THE COMMON GROUND BETWEEN THE TWO BOARDS**
+![image](https://github.com/murphyn6/ECE484PinballMachine/assets/158515070/7e2faf0b-b2db-40bc-8299-52e3c04fb10f)
