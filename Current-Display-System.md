@@ -1,5 +1,6 @@
 1. The display capabilities for this machine come from a single Adafruit 2050 TFTLCD display, the screen has touch capabilities for future iterations. The screen is driven by an HX8375D mobile display driver. Newer models of the display utilize an IL9341 chip. 
 The screen can be found here: https://www.adafruit.com/product/2050
+![IMG_2701](https://github.com/jbowens130/pinball-scoring/assets/158515070/9da90167-a4ab-4acc-a075-05b4f28569e8)
 
 ***
 
