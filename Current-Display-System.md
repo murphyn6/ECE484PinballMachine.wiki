@@ -22,5 +22,11 @@ CS, CD and RST are "flexible" meaning they can be assigned to any digital pin no
 The picture below shows the correct headers to use for SPI communication. 
 ![IMG_2727](https://github.com/murphyn6/ECE484PinballMachine/assets/158515070/a8e3b05f-c36e-4a68-9f7c-91f52ddb8659)
 
-
 ***
+**Libraries needed for screen functionality**
+* Adafruit_HX8375D (SPI communication to screen)
+* Adafruit_GFX (Basic graphics functionalities)
+***
+**Mounting**
+We cut a rectangle that was the size of the screen using a hobby knife, then press fit the screen into the machine. This gave a snug fit that held up during our play tests. 
+*** 
