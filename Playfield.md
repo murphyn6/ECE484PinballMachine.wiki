@@ -1,6 +1,6 @@
-![image2 (76)](https://github.com/murphyn6/ECE484PinballMachine/assets/82481374/a1abd32c-9fa2-4e49-b70f-3695edc88aff)
-
 # Welcome to the playfield aspect of our 484 final pinball machine project. Get ready to hit some balls, get some bases, and win at a game at Wrigley Field! 
+
+![image2 (76)](https://github.com/murphyn6/ECE484PinballMachine/assets/82481374/a1abd32c-9fa2-4e49-b70f-3695edc88aff)
 
 Within the scope of the project involving a baseball centric game and system design for a pinball machine, my solo aspect is the design, development, and integration of an interactive playfield. Please reference https://github.com/Frederick-Levins/ECE484SoloPB-PF/wiki for individual wiki and repo for playfield. As described below:
 
