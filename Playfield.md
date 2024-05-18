@@ -38,3 +38,15 @@ In conclusion, the playfield objective is to introduce and increase interaction 
 
 ![image15 (3)](https://github.com/murphyn6/ECE484PinballMachine/assets/82481374/a311f714-9739-492b-a075-f2e58b85d2b8)
 
+
+
+https://github.com/murphyn6/ECE484PinballMachine/assets/82481374/d20e2858-407c-4480-bf27-82666a330e4f
+
+
+https://github.com/murphyn6/ECE484PinballMachine/assets/82481374/8e28569d-11ab-40df-b46f-0756ea456be0
+
+
+https://github.com/murphyn6/ECE484PinballMachine/assets/82481374/7edf907a-d642-4c24-b80a-11e517cf8366
+
+
+
