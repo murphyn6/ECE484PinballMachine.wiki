@@ -41,6 +41,7 @@ Single at first base. This is the scoring position and is symbolic of a ball has
 
 
 
+This video shows the way the playfield would move theoretically if a player was hitting the ball into each hole of scoring positions. The photoresistor reads the light intensity change, powers the servos, knocks the ball out, and the play continues. Notice the issue with the servo at position two, this was not an issue during the original demo. It became an issue after the fact because the board had been moved leading to slight obstruction from the inside of the cardboard. This can easily be fixed by moving the servo to not hit the center area of the inside of the board. 
 https://github.com/murphyn6/ECE484PinballMachine/assets/82481374/d20e2858-407c-4480-bf27-82666a330e4f
 
 
