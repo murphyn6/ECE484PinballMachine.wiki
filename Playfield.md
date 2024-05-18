@@ -56,9 +56,11 @@ This video shows the way the playfield would move theoretically if a player was 
 
 https://github.com/murphyn6/ECE484PinballMachine/assets/82481374/d20e2858-407c-4480-bf27-82666a330e4f
 
+This video further shows the simple issue at hand in the video above. This is a simple fix and not detrimental to play. 
 
 https://github.com/murphyn6/ECE484PinballMachine/assets/82481374/8e28569d-11ab-40df-b46f-0756ea456be0
 
+Another angle of the servo and photoresistor functionality for clearer view.
 
 https://github.com/murphyn6/ECE484PinballMachine/assets/82481374/7edf907a-d642-4c24-b80a-11e517cf8366
 
